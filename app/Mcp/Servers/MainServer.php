@@ -2,6 +2,7 @@
 
 namespace App\Mcp\Servers;
 
+use App\Mcp\Tools\SmsTool;
 use Laravel\Mcp\Server;
 
 class MainServer extends Server
@@ -29,7 +30,7 @@ class MainServer extends Server
      * @var array<int, class-string<\Laravel\Mcp\Server\Tool>>
      */
     protected array $tools = [
-        //
+        SmsTool::class,
     ];
 
     /**
